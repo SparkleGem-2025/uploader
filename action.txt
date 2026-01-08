@@ -1,0 +1,8 @@
+Settings → Secrets → Actions → New repository secret
+添加以下几个 Secret：
+
+APP_STORE_CONNECT_KEY_ID	你的 Key ID
+APP_STORE_CONNECT_ISSUER_ID	Issuer ID
+APP_STORE_CONNECT_API_KEY	.p8 文件内容（完整复制进去）
+APP_IDENTIFIER	com.gem.sparkle
+IPA_PATH	例如：./build/SparkleGemProject.ipa
